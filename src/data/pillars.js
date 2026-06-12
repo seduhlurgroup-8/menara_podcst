@@ -1,0 +1,58 @@
+export const pillars = [
+  {
+    id: 1,
+    number: "01",
+    name: "Business Things",
+    label: "Mesin Pertumbuhan",
+    description: "Merancang mesin pendapatan melalui pengembangan bisnis, penjualan & pemasaran, serta model bisnis yang solid.",
+    accent: "amber",
+  },
+  {
+    id: 2,
+    number: "02",
+    name: "Operations",
+    label: "Tulang Punggung",
+    description: "Membangun proses inti yang efisien dan berkualitas untuk memastikan konsistensi dalam eksekusi.",
+    accent: "blue",
+  },
+  {
+    id: 3,
+    number: "03",
+    name: "Risk",
+    label: "Perisai",
+    description: "Secara proaktif mengidentifikasi dan memitigasi semua potensi ancaman untuk menjamin keberlanjutan.",
+    accent: "amber",
+  },
+  {
+    id: 4,
+    number: "04",
+    name: "Service",
+    label: "Jantung",
+    description: "Menjadikan pengalaman pelanggan sebagai pusat dari semua yang kita lakukan untuk membangun loyalitas.",
+    accent: "blue",
+  },
+  {
+    id: 5,
+    number: "05",
+    name: "Human Capital",
+    label: "Aset Utama",
+    description: "Menarik, mengembangkan, dan mempertahankan talenta terbaik yang mendorong pertumbuhan.",
+    accent: "amber",
+  },
+  {
+    id: 6,
+    number: "06",
+    name: "Finance",
+    label: "Aliran Darah",
+    description: "Menjamin kesehatan finansial melalui pengelolaan arus kas, penganggaran, dan pelaporan yang transparan.",
+    accent: "blue",
+  },
+  {
+    id: 7,
+    number: "07",
+    name: "Culture",
+    label: "Atmosfer",
+    description: "Membangun nilai-nilai bersama dan etos kerja yang mengikat semua pilar menjadi satu kesatuan yang kuat.",
+    accent: "amber",
+  }
+];
