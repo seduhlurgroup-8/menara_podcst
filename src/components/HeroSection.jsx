@@ -14,12 +14,12 @@ const HeroSection = () => {
         <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 flex flex-col lg:flex-row items-center justify-between gap-12 mt-10">
           
           {/* Left Column: Text Content */}
-          <div className="flex-1 text-left w-full lg:max-w-2xl">
+          <div className="flex-1 text-left w-full xl:max-w-2xl">
             <p className="font-sans text-xs md:text-sm font-bold tracking-[0.2em] text-signal-amber uppercase mb-6 animate-fade-up" style={{ animationDelay: '0.1s' }}>
               PODCAST · BISNIS & KEHIDUPAN
             </p>
             
-            <h1 className="font-display text-6xl md:text-8xl lg:text-9xl text-tower-ivory tracking-wider mb-6 animate-fade-up" style={{ animationDelay: '0.2s' }}>
+            <h1 className="font-display text-5xl md:text-7xl lg:text-8xl text-tower-ivory tracking-wider mb-6 animate-fade-up" style={{ animationDelay: '0.2s' }}>
               MENARA
             </h1>
             

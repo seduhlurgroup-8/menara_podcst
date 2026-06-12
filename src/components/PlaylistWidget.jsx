@@ -37,7 +37,7 @@ export default function PlaylistWidget() {
   };
 
   return (
-    <div className="hidden lg:flex fixed top-1/2 right-6 -translate-y-1/2 z-50 items-start">
+    <div className="hidden xl:flex fixed top-1/2 right-6 -translate-y-1/2 z-50 items-start">
       <motion.div
         initial={{ opacity: 0, x: 50 }}
         animate={{ opacity: 1, x: 0 }}
