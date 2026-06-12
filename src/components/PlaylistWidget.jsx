@@ -4,13 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Play, Pause, SkipBack, SkipForward, Music } from 'lucide-react';
 import Image from 'next/image';
+import { getImagePath } from "@/lib/utils";
 
 const DUMMY_PLAYLIST = [
-  { id: 1, title: "Sinyal Pasar 2026", author: "Danu & Riza", duration: "45:20", cover: "/menara-hosts.png" },
-  { id: 2, title: "Membangun Tim Solid", author: "Danu & Riza", duration: "38:15", cover: "/menara-hosts.png" },
-  { id: 3, title: "Investasi vs Bootstrap", author: "Danu & Riza", duration: "52:10", cover: "/menara-hosts.png" },
-  { id: 4, title: "Mentalitas Founder", author: "Danu & Riza", duration: "41:30", cover: "/menara-hosts.png" },
-  { id: 5, title: "Masa Depan AI", author: "Danu & Riza", duration: "33:45", cover: "/menara-hosts.png" },
+  { id: 1, title: "Sinyal Pasar 2026", author: "Danu & Riza", duration: "45:20", cover: getImagePath("/menara-hosts.png") },
+  { id: 2, title: "Membangun Tim Solid", author: "Danu & Riza", duration: "38:15", cover: getImagePath("/menara-hosts.png") },
+  { id: 3, title: "Investasi vs Bootstrap", author: "Danu & Riza", duration: "52:10", cover: getImagePath("/menara-hosts.png") },
+  { id: 4, title: "Mentalitas Founder", author: "Danu & Riza", duration: "41:30", cover: getImagePath("/menara-hosts.png") },
+  { id: 5, title: "Masa Depan AI", author: "Danu & Riza", duration: "33:45", cover: getImagePath("/menara-hosts.png") },
 ];
 
 export default function PlaylistWidget() {

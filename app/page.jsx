@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
+import { getImagePath } from "@/lib/utils";
 import HeroSection from '../src/components/HeroSection';
 import PhilosophySection from '../src/components/PhilosophySection';
 import HostCard from '../src/components/HostCard';
@@ -34,7 +35,7 @@ export default function Home() {
 
             <div className="relative w-full max-w-4xl mx-auto h-[400px] md:h-[500px] rounded-3xl overflow-hidden glass mb-8 shadow-2xl">
               <Image 
-                src="/menara-hosts.png" 
+                src={getImagePath("/menara-hosts.png")} 
                 alt="Menara Hosts" 
                 fill 
                 className="object-cover object-top"

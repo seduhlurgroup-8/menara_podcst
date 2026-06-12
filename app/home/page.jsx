@@ -3,6 +3,7 @@
 import { Search, Bell, Mic2 } from "lucide-react";
 import GlassmorphicNav from "../../src/components/GlassmorphicNav";
 import PodcastCard from "../../src/components/PodcastCard";
+import { getImagePath } from "@/lib/utils";
 import { motion } from "framer-motion";
 
 export default function Home() {
@@ -17,13 +18,13 @@ export default function Home() {
       id: "1",
       title: "Beats Around Town",
       host: "Benjamin Reed",
-      image: "/podcast-beats.png",
+      image: getImagePath("/podcast-beats.png"),
     },
     {
       id: "2",
       title: "Echoes of Rock Music",
       host: "Samuel Foster",
-      image: "/podcast-echoes.png",
+      image: getImagePath("/podcast-echoes.png"),
     },
   ];
 

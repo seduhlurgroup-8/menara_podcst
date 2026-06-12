@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import { getImagePath } from "@/lib/utils";
 
 const HostCard = ({ host }) => {
   return (
@@ -9,7 +10,7 @@ const HostCard = ({ host }) => {
         {/* Real Photo Avatar Placeholder */}
         <div className="w-16 h-16 mb-4 rounded-full border border-static-gray/30 overflow-hidden relative shrink-0">
           <Image 
-            src="/menara-hosts.png" 
+            src={getImagePath("/menara-hosts.png")} 
             alt={host.name} 
             fill 
             className={`object-cover ${host.initials === 'DN' ? 'object-[20%_20%]' : 'object-[80%_20%]'}`} 

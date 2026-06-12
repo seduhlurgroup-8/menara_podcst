@@ -4,13 +4,14 @@ import { ArrowLeft, Share2 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useParams } from "next/navigation";
+import { getImagePath } from "@/lib/utils";
 import NeonPlayerControls from "../../../src/components/NeonPlayerControls";
 import { motion } from "framer-motion";
 
 export default function PlayerClient() {
   const params = useParams();
   // Mock data based on ID
-  const imageSrc = params.id === "1" ? "/podcast-beats.png" : "/podcast-echoes.png";
+  const imageSrc = params.id === "1" ? getImagePath("/podcast-beats.png") : getImagePath("/podcast-echoes.png");
 
   return (
     <div className="relative min-h-screen bg-brand-black overflow-hidden flex flex-col">
