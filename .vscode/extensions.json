@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "bradlc.vscode-tailwindcss",
+    "ms-azuretools.vscode-docker",
+    "ckshitij.postgresql",
+    "prisma.prisma",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "eamodio.gitlens",
+    "rangav.vscode-thunder-client",
+    "ritwickdey.liveserver",
+    "github.copilot"
+  ]
+}

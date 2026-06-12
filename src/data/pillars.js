@@ -4,7 +4,7 @@ export const pillars = [
     number: "01",
     name: "Business Things",
     label: "Mesin Pertumbuhan",
-    description: "Merancang mesin pendapatan melalui pengembangan bisnis, penjualan & pemasaran, serta model bisnis yang solid.",
+    description: "Ngobrolin gimana cara bikin bisnis terus jalan dan berkembang — dari pengembangan usaha, jualan, marketing, sampai model bisnis yang masuk akal buat dijalanin.",
     accent: "amber",
   },
   {
@@ -12,7 +12,7 @@ export const pillars = [
     number: "02",
     name: "Operations",
     label: "Tulang Punggung",
-    description: "Membangun proses inti yang efisien dan berkualitas untuk memastikan konsistensi dalam eksekusi.",
+    description: "Bahas proses harian di balik layar — biar semua hal bisa berjalan rapi, konsisten, dan nggak bikin pusing tiap hari.",
     accent: "blue",
   },
   {
@@ -20,7 +20,7 @@ export const pillars = [
     number: "03",
     name: "Risk",
     label: "Perisai",
-    description: "Secara proaktif mengidentifikasi dan memitigasi semua potensi ancaman untuk menjamin keberlanjutan.",
+    description: "Ngomongin hal-hal yang sering luput tapi penting — gimana kita bisa lebih siap menghadapi risiko, biar bisnis tetap aman dan bisa bertahan lama.",
     accent: "amber",
   },
   {
@@ -28,7 +28,7 @@ export const pillars = [
     number: "04",
     name: "Service",
     label: "Jantung",
-    description: "Menjadikan pengalaman pelanggan sebagai pusat dari semua yang kita lakukan untuk membangun loyalitas.",
+    description: "Fokus ke pengalaman pelanggan — gimana caranya bikin orang merasa diperhatikan, nyaman, dan akhirnya balik lagi.",
     accent: "blue",
   },
   {
@@ -36,7 +36,7 @@ export const pillars = [
     number: "05",
     name: "Human Capital",
     label: "Aset Utama",
-    description: "Menarik, mengembangkan, dan mempertahankan talenta terbaik yang mendorong pertumbuhan.",
+    description: "Cerita soal orang-orang di balik bisnis — gimana kita merekrut, ngembangin, dan menjaga tim yang solid dan betah.",
     accent: "amber",
   },
   {
@@ -44,7 +44,7 @@ export const pillars = [
     number: "06",
     name: "Finance",
     label: "Aliran Darah",
-    description: "Menjamin kesehatan finansial melalui pengelolaan arus kas, penganggaran, dan pelaporan yang transparan.",
+    description: "Bahas hal-hal seputar uang dengan cara yang santai — arus kas, budgeting, sampai laporan keuangan biar semua jelas dan nggak bikin deg-degan.",
     accent: "blue",
   },
   {
@@ -52,7 +52,15 @@ export const pillars = [
     number: "07",
     name: "Culture",
     label: "Atmosfer",
-    description: "Membangun nilai-nilai bersama dan etos kerja yang mengikat semua pilar menjadi satu kesatuan yang kuat.",
+    description: "Ngobrolin nilai dan kebiasaan yang bikin tim terasa \"satu\" — fondasi yang bikin semua pilar lain jadi nyambung.",
     accent: "amber",
+  },
+  {
+    id: 8,
+    number: "08",
+    name: "EVF",
+    label: "Energi, Vibrasi, Frekuensi",
+    description: "Bagian yang sering kelewat tapi kerasa banget — soal mood tim, suasana kerja, dan \"rasa\" yang ditangkap pelanggan begitu mereka datang. Kami percaya, kalau energinya pas, semua hal lain jadi lebih ringan dijalanin.",
+    accent: "blue",
   }
 ];
