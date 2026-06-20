@@ -1,7 +1,9 @@
+const isGithubActions = process.env.GITHUB_ACTIONS || false;
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
-  basePath: '/menara_podcst',
+  basePath: isGithubActions ? '/menara_podcst' : '',
   images: {
     unoptimized: true,
   },
